@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖 Untuk Prista Laura 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== BINTANG ===== -->
+    <div id="stars"></div>
+
+    <!-- ===== HATI JATUH ===== -->
+    <div id="heartsContainer"></div>
+
+    <!-- ===== MUSIC PLAYER ===== -->
+    <div class="music-player" onclick="toggleMusic()">
+        <i class="fas fa-music" id="musicIcon"></i>
+        <span id="musicStatus">🎵 Putar Musik</span>
+    </div>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="container">
+
+        <!-- ===== KOTAK KADO ===== -->
+        <div class="gift-box" id="giftBox" onclick="openGift()">
+            <div class="gift-lid" id="giftLid">
+                <div class="ribbon-top"></div>
+                <div class="gift-sparkle">✨</div>
+            </div>
+            <div class="gift-body">
+                <div class="ribbon-x"></div>
+                <div class="ribbon-y"></div>
+                <div class="gift-text">🎁</div>
+            </div>
+            <div class="click-hint">✨ Klik untuk membuka kejutan! ✨</div>
+        </div>
+
+        <!-- ===== ISI KADO ===== -->
+        <div class="gift-content" id="giftContent">
+            <div class="card">
+
+                <!-- ===== HEADER ===== -->
+                <div class="card-header">
+                    <div class="header-hearts">
+                        <span>💖</span><span>💕</span><span>💗</span>
+                    </div>
+                    <i class="fas fa-heart pulse"></i>
+                    <h1>💖Teruntuk Laura...💖</h1>
+                    <p class="subtitle-header">Dari seseorang yang sangat mengagumimu</p>
+                    <div class="header-hearts">
+                        <span>💗</span><span>💕</span><span>💖</span>
+                    </div>
+                </div>
+
+                <!-- ===== BODY ===== -->
+                <div class="card-body">
+
+                    <!-- ===== FOTO PACAR ===== -->
+                    <div class="photo-container">
+                        <div class="photo-frame">
+                            <!-- 
+                                🟢 CARA MENGGANTI FOTO PACAR:
+                                
+                                CARA 1 - PAKAI FOTO DARI INTERNET:
+                                Ganti src di bawah dengan URL gambar Anda
+                                Contoh: src="https://i.imgur.com/nama-foto.jpg"
+                                
+                                CARA 2 - PAKAI FOTO LOKAL:
+                                Ganti src="foto-pacar.jpg"
+                                Lalu letakkan file foto di folder yang sama
+                            -->
+                            <img src="wong idup.jpg" alt="Foto Pacar" id="photoPacar">
+                            <div class="photo-glow"></div>
+                            <div class="photo-border-animation"></div>
+                        </div>
+                        <div class="photo-hearts">
+                            <span>💕</span><span>💖</span><span>💗</span><span>💝</span><span>💓</span>
+                        </div>
+                        <div class="photo-caption">💕💕</div>
+                    </div>
+
+                    <!-- ===== NAMA PACAR ===== -->
+                    <div class="name-section">
+                        <h2 id="namaPacar">💕Prista Laura💕</h2>
+                        <p class="subtitle">🌹 Buka 🌹</p>
+                        <div class="divider">
+                            <span>💖</span><span>🌸</span><span>💖</span>
+                        </div>
+                    </div>
+
+                    <!-- ===== PESAN CINTA ===== -->
+                    <div class="message">
+                        <p class="greeting">🌹 Hai Laura,</p>
+                        <div class="love-letter">
+                            <p>
+                                Dari dulu pertama kali aku melihatmu, 
+                                aku tahu kamu adalah seseorang yang istimewa. 
+                            </p>
+                            <p>
+                                Kamu adalah alasan aku tersenyum setiap hari. 
+                                Kamu adalah pelangi di hari-hariku yang kelabu. 
+                                Kamu adalah segalanya bagiku. 💕
+                            </p>
+                            <div class="highlight">
+                                <i class="fas fa-heart"></i>
+                                Aku mengagumimu lebih dari kata-kata yang bisa diungkapkan
+                                <i class="fas fa-heart"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== 10 ALASAN CINTA ===== -->
+                    <div class="reasons">
+                        <h3>❤️ 10 Alasan Aku ingin Mencintaimu ❤️</h3>
+                        <div class="reasons-grid">
+                            <div class="reason-item"><span class="number">1</span> Senyumanmu yang menawan</div>
+                            <div class="reason-item"><span class="number">2</span> Matamu yang berkilau</div>
+                            <div class="reason-item"><span class="number">3</span> Caramu membuatku bahagia</div>
+                            <div class="reason-item"><span class="number">5</span> Kebaikan hatimu</div>
+                            <div class="reason-item"><span class="number">6</span> Caramu tertawa</div>
+                            <div class="reason-item"><span class="number">7</span> Kedisiplinan</div>
+                            <div class="reason-item"><span class="number">8</span> Caramu peduli pada orang lain</div>
+                            <div class="reason-item"><span class="number">9</span> Kamu adalah inspirasiku</div>
+                            <div class="reason-item"><span class="number">10</span> Kamu adalah segalanya 💕</div>
+                        </div>
+                    </div>
+
+                    <!-- ===== GALERI KENANGAN ===== -->
+                    <div class="memory-gallery">
+                        <h3>📸 Kenapa harus kagum denganmu</h3>
+                        <div class="gallery-grid">
+                            <div class="gallery-item" onclick="showMemory('Pertama Kali Bertemu')">
+                                <i class="fas fa-heart"></i>
+                                <span>Pertama Kali Mengagumimu</span>
+                            </div>
+                            <div class="gallery-item" onclick="showMemory('Kencan Pertama')">
+                                <i class="fas fa-heart"></i>
+                                <span></span>
+                            </div>
+                            <div class="gallery-item" onclick="showMemory('Hari Spesial')">
+                                <i class="fas fa-heart"></i>
+                                <span>Mulai ada Rasa</span>
+                            </div>
+                            <div class="gallery-item" onclick="showMemory('Momen Bahagia')">
+                                <i class="fas fa-heart"></i>
+                                <span>Ungkapan</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== COUNTDOWN ===== -->
+                    <div class="countdown">
+                        <h3>⏳ Hitung Mundur</h3>
+                        <div class="timer" id="timer">
+                            <div class="time-box">
+                                <span class="number" id="days">00</span>
+                                <span class="label">Hari</span>
+                            </div>
+                            <div class="time-box">
+                                <span class="number" id="hours">00</span>
+                                <span class="label">Jam</span>
+                            </div>
+                            <div class="time-box">
+                                <span class="number" id="minutes">00</span>
+                                <span class="label">Menit</span>
+                            </div>
+                            <div class="time-box">
+                                <span class="number" id="seconds">00</span>
+                                <span class="label">Detik</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== LOVE METER ===== -->
+                    <div class="love-meter">
+                        <h3>💖 Love Meter 💖</h3>
+                        <div class="meter-bar">
+                            <div class="meter-fill" id="meterFill"></div>
+                        </div>
+                        <p class="meter-text">Cintaku padamu: <strong>♾️ Tak Terbatas</strong></p>
+                    </div>
+
+                    <!-- ===== SURPRISE BUTTON ===== -->
+                    <div class="surprise-btn">
+                        <button onclick="showSurprise()">
+                            <i class="fas fa-gift"></i> Kejutan Spesial!
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- ===== FOOTER ===== -->
+                <div class="card-footer">
+                    <p>💕 Dari: <strong>Orang yang selalu mencintaimu 💕</strong></p>
+                    <div class="social-icons">
+                        <a href="#" onclick="alert('💕 Aku sayang kamu!')"><i class="fab fa-instagram"></i></a>
+                        <a href="#" onclick="alert('💕 Kamu adalah segalanya!')"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" onclick="alert('💕 Selalu di hatiku!')"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" onclick="alert('💕 Musik untukmu!')"><i class="fab fa-spotify"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ===== SURPRISE OVERLAY ===== -->
+        <div class="surprise-overlay" id="surpriseOverlay">
+            <div class="surprise-modal">
+                <div class="confetti-container" id="confettiContainer"></div>
+                <i class="fas fa-heart pulse"></i>
+                <h2>🎉 SURPRISE! 🎉</h2>
+                <p>Kamu adalah hadiah terindah dalam hidupku!</p>
+                <div class="surprise-emoji">🌹💖😘💕🌹</div>
+                <div class="surprise-message">
+                    <p>"Aku berjanji akan selalu mencintaimu,</p>
+                    <p>menjagamu, dan membuatmu bahagia</p>
+                    <p>setiap hari. Kamu adalah segalanya bagiku."</p>
+                </div>
+                <button onclick="closeSurprise()">
+                    <i class="fas fa-heart"></i> Aku Sayang Kamu!
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+ 
